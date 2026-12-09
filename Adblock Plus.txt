@@ -665,6 +665,7 @@
 ||www.siterec.site^
 ||www.step555.ru^
 ||zbs.etodomendlyareklamy.ru^
+||x.everestop.io^
 !
 ! GoAdserver : go.goadserver.com disguised advertising networks
 !
@@ -16987,7 +16988,6 @@
 ||jqtfoe92.com^
 ||jqtqoknktzy.space^
 ||jqtree.com^
-||jqueryoi.com^
 ||jqueryserve.org^
 ||jqueryserver.com^
 ||jqwjbyqawgzjj.top^
@@ -37340,7 +37340,6 @@
 ||counter.monkeybanana3.com^
 ||analytic-client.playful-fairies.com^
 ||tk.promit.ru^
-||stats.vk-portal.net^
 ||cws.conviva.com^
 ||event.syndigo.cloud^
 ||event.webcollage.net^
@@ -42828,8 +42827,6 @@
 ||stat*.1internet.tv^
 ||stat24.meta.ua^
 ||statetc.nate.com^
-||static-ads.zaloapp.com^
-||static.cloudflareinsights.com^
 ||static.parsely.com^
 ||statistics.11880.com^
 ||statistics.crowdynews.com^
