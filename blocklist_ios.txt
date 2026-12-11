@@ -259,6 +259,7 @@
 ||ipify.org^
 ||api.ipify.org^
 ||ifconfig.me^
+||searchapp.bundleassets.example^
 ||snowplow-pixel.tradingview.com^
 ||mobile-sp.tradingview.com^
 ||lb._dns-sd._udp.bbrouter^$important
