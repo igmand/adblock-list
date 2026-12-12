@@ -2,7 +2,7 @@
 ! Title:  Blocklist iOS
 ! Homepage:https://github.com/igmand/adblock-list
 ! Description: Filter of malicious web resources (phishing, ads, malware, trackers) targeting ios
-!! Last updated: 2026-12-09
+!! Last updated: 2026-12-12
 
 ||ads.mopub.com^$important
 ||crashlytics.com^$important
@@ -12,6 +12,23 @@
 ||adservice.google.com^
 ||adsdk.yandex.ru^
 ||ad.mail.ru^
+||status-tracker.wb.ru^
+||banners-bt.wildberries.ru^
+||marketing-info.wildberries.ru^
+||ip4.tracker-api.vk-analytics.ru^
+||config.ads.vungle.com^
+||report.appmetrica.yandex.net^
+||ssb-global.smartadserver.com^
+||config.aps.amazon-adsystem.com^
+||diffuser-cdn.app-us1.com^
+||www.ipqualityscore.com^
+||wtrk.link^
+||sb.scorecardresearch.com^
+||geo.yahoo.com^
+||network-lc.ru^
+||startup.mobile.webvisor.com^
+||privacy-cs.mail.ru^
+||venetia.iad.appboy.com^
 ||ads.betweendigital.com^
 ||applovin.com^
 ||applvn.com^
@@ -328,8 +345,9 @@
 ||www.youtube.com/api/stats/ads^
 ||www.youtube.com/ptracking^
 ||youtube.com/youtubei/v1/log_event?alt=json^$xhr
-||www.youtube.com/pagead/
+||www.youtube.com/pagead/^
 ||www.googleadservices.com^$important
+||csp.withgoogle.com^
 ||googleadservices.com^$important
 ||googleads.g.doubleclick.net^$important
 ||googlesyndication.com^$important
