@@ -29,6 +29,9 @@
 ||startup.mobile.webvisor.com^
 ||privacy-cs.mail.ru^
 ||venetia.iad.appboy.com^
+||geolocation.onetrust.com^
+||crl.godaddy.com^
+||ocsp.godaddy.com^
 ||ads.betweendigital.com^
 ||applovin.com^
 ||applvn.com^
