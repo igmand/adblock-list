@@ -45,6 +45,8 @@
 ||api-adservices.apple.com^
 ||api.onesignal.com^
 ||api*.amplitude.com^
+||api.loomit.ai^
+||sdk.cloudx.io^
 ||inmobi.com^
 ||data.flurry.com^
 ||pangle.io^
