@@ -98,6 +98,13 @@
 ||yandex.by/an/count/^$important
 ||yandex.by/an/count/$app=~com.yandex.browser
 ||metrika.js^
+||jivosite.com^
+||cdn.diginetica.net^
+||api.mindbox.ru^
+||bzrcdn.openai.com^
+||geojs.io^
+||clarity.ms^
+||trkapi.impact.com^
 ||egress.yandex.net^
 ||gnezdo.ru^
 ||sape.ru^
