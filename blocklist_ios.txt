@@ -2,7 +2,7 @@
 ! Title:  Blocklist iOS
 ! Homepage:https://github.com/igmand/adblock-list
 ! Description: Filter of malicious web resources (phishing, ads, malware, trackers) targeting ios
-!! Last updated: 2026-12-12
+!! Last updated: 2026-12-14
 
 ||ads.mopub.com^$important
 ||crashlytics.com^$important
@@ -12,6 +12,10 @@
 ||adservice.google.com^
 ||adsdk.yandex.ru^
 ||ad.mail.ru^
+||statsig.com^
+||ipify.org^
+||prodregistryv2.org^
+||featureassets.org^
 ||status-tracker.wb.ru^
 ||banners-bt.wildberries.ru^
 ||marketing-info.wildberries.ru^
@@ -148,7 +152,6 @@
 ||t.rtbwave.com^
 ||rtb.dynotech.io^
 ||frontend.vh.yandex.ru^
-||test-gateway.instagram.com^
 ||api.rivox.io^
 ||cdn.carrotquest.app^
 ||artemsedin74.github.io^
@@ -365,7 +368,6 @@
 ||googlesyndication.com^$important
 ||googletagmanager.com^$important
 ||www.googletagservices.com^
-||play.googleapis.com^
 ||iosantiabuse-pa.googleapis.com^
 ||suggestqueries.l.google.com^
 ||suggestqueries.google.com^
@@ -380,13 +382,8 @@
 ||redirector.c.youtube.com^
 ||redirector.googlevideo.com^$important
 ||restrict.youtube.com^
-||lh3.googleusercontent.com^
-||lh4.googleusercontent.com^
-||lh5.googleusercontent.com^
-||lh6.googleusercontent.com^
 ||r3.sn-tn.googlevideo.com^
 ||r3---sn-tn.googlevideo.com^
-||people-pa.googleapis.com^
 ||ads.youtube.com^
 ||yt3.ggpht.com^$important
 ||analytics.youtube.com^
@@ -403,7 +400,6 @@
 ||pagead-tpc.l.google.com^
 ||pagead2.googlesyndication.com^
 ||firebaselogging-pa.googleapis.com^
-||locationhistory-pa.googleapis.com^
 ||video-stats.l.google.com^
 ||googleads.g.doubleclick.net/pagead/id^$important
 ||static.doubleclick.net^$important
@@ -640,7 +636,6 @@
 ||omicron^
 ||ip.mail.ru^
 ||ipv4.mail.ru^
-||internal.api.vk.ru^
 ||calls.okcdn.ru^
 ||m.mradx.net^
 ||eh.vk.com^
