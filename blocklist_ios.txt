@@ -357,6 +357,7 @@
 ||securepubads.g.doubleclick.net/tag/js/gpt.js$script
 ||api.mindbox.ru/scripts/v1/tracker.js$script
 ||rum.u-team.by/matomo.js$script
+||static.cloudflareinsights.com/beacon.min.js$script
 ||googleads.g.doubleclick.net/pagead/id*
 
 ! youtube adblock
