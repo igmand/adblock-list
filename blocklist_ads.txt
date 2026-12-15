@@ -344,8 +344,7 @@
 ||googleadservices.com^
 ||googlesyndication.com^
 ||googletagmanager.com^
-||play.googleapis.com^
-||lh6.googleusercontent.com^
+||adsense.googleapis.com^
 ||iosantiabuse-pa.googleapis.com^
 ||suggestqueries.l.google.com^
 ||suggestqueries.google.com^
@@ -364,10 +363,11 @@
 ||ads.youtube.com^
 ||yt3.ggpht.com^
 ||analytics.youtube.com^
-||hn9e.googlevideo.com^
 ||ai.ytimg.com^
 ||youtubei/v1/log_event?alt=json$script
 ||video-analytics.google.com^
+||pagead2.googleadservices.com^
+||googleads.googleapis.com^
 ||googleads.g.doubleclick.net/pagead^
 ||www.google.by/pagead^
 ||www.google.com/pagead^
