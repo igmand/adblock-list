@@ -374,6 +374,7 @@
 ||googlesyndication.com^$important
 ||googletagmanager.com^$important
 ||www.googletagservices.com^
+||googleads.googleapis.com^
 ||iosantiabuse-pa.googleapis.com^
 ||suggestqueries.l.google.com^
 ||suggestqueries.google.com^
@@ -388,12 +389,9 @@
 ||redirector.c.youtube.com^
 ||redirector.googlevideo.com^$important
 ||restrict.youtube.com^
-||r3.sn-tn.googlevideo.com^
-||r3---sn-tn.googlevideo.com^
 ||ads.youtube.com^
 ||yt3.ggpht.com^$important
 ||analytics.youtube.com^
-||hn9e.googlevideo.com^
 ||ai.ytimg.com^
 ||youtubei/v1/log_event?alt=json$script
 ||video-analytics.google.com^
@@ -409,7 +407,11 @@
 ||video-stats.l.google.com^
 ||googleads.g.doubleclick.net/pagead/id^$important
 ||static.doubleclick.net^$important
+||sn-cxauxaxjvh-hn9es.googlevideo.com^
+||sn-4g5ednse.googlevideo.com^
 ||static.doubleclick.net/instream/ad_status.js$script
+||tagmanager.google.com^
+||tagmanager.googleapis.com^
 ||www.googletagmanager.com/gtm.js$script
 ||www.google-analytics.com/analytics.js$script
 ||googletagmanager.com/gtag/js$script,redirect=googletagmanager_gtm.js$script
@@ -419,6 +421,7 @@
 ||*.doubleclick.net/*/pixel^$image,1x1,important
 ||adtrafficquality.google^
 ||stun.l.google.com^
+||youtubei.googleapis.com^
 
  !! Blocks Apple native broadband tracker
 
