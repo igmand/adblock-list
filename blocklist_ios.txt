@@ -2,7 +2,7 @@
 ! Title:  Blocklist iOS
 ! Homepage:https://github.com/igmand/adblock-list
 ! Description: Filter of malicious web resources (phishing, ads, malware, trackers) targeting ios
-!! Last updated: 2026-12-14
+!! Last updated: 2026-12-19
 
 ||ads.mopub.com^$important
 ||crashlytics.com^$important
@@ -430,6 +430,7 @@
 ||advertising.apple.com^
 ||advp.apple.com^
 ||api-adservices.apple.com^
+||api.smoot.apple.com^
 ||apple-cloudkit.com^
 ||apple-relay.apple.com^
 ||apple.com/adnetwork^
@@ -446,6 +447,7 @@
 ||books-analytics-events.apple.com^
 ||cdn-xp-ingest-ab.v.aaplimg.com^
 ||cdn-xp-ingest.edge.apple^
+||cf.iadsdk.apple.com^
 ||cl3.apple.com^
 ||cstat-lb.apple.com.akadns.net^
 ||cstat-origin.apple.com^
@@ -469,6 +471,7 @@
 ||feedbackws.icloud.com^
 ||feedbackws.icloud.com.cn^
 ||gateway.icloud.com^
+||gsp57-ssl-background.ls.apple.com^
 ||graffiti-tags.apple.com^
 ||gs-loc.apple.com^
 ||iad-apple.com.akadns.net^
