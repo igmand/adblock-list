@@ -669,6 +669,10 @@
 ||sentry-saas.rambler-co.ru^
 ||trafffgen.rambler.ru^
 ||px316.telecid.ru^
+||14735.beacon.alice.yandex.ru^
+||uniproxy.alice.yandex.ru^
+||uniproxy.alice.yandex.net^
+||rpc.alice.yandex.ru^
 @@||static.rambler.ru^
 
 
