@@ -300,7 +300,6 @@
 ||snowplow-pixel.tradingview.com^
 ||mobile-sp.tradingview.com^
 ||lb._dns-sd._udp.bbrouter^$important
-||xz.fbcdn.net^
 ||dmp.sbermarketing.ru^
 ||adservings.ru^
 ||cdn.onesignal.com^
