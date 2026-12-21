@@ -2,7 +2,7 @@
 ! Title:  Blocklist iOS
 ! Homepage:https://github.com/igmand/adblock-list
 ! Description: Filter of malicious web resources (phishing, ads, malware, trackers) targeting ios
-!! Last updated: 2026-12-19
+!! Last updated: 2026-12-21
 
 ||ads.mopub.com^$important
 ||crashlytics.com^$important
@@ -710,6 +710,10 @@
 ||webvisor.com^
 ||easytomessage.com^
 ||jpush.cn^
+||www.bsappapi.cc^
+||www.binance.info^
+||www.binance.click^
+||io.appmessages.com^
 ||app-ads-services.com^
 ||jpush.io^
 ||jiguang.cn^
