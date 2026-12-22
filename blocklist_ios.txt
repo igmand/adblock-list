@@ -715,6 +715,7 @@
 ||www.binance.click^
 ||io.appmessages.com^
 ||app-ads-services.com^
+||geolocation.onetrust.com^
 ||jpush.io^
 ||jiguang.cn^
 ||apmplus.volces.com^
