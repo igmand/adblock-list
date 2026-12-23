@@ -420,7 +420,7 @@
 ||*.doubleclick.net/*/pixel^$image,1x1,important
 ||adtrafficquality.google^
 ||stun.l.google.com^
-||youtubei.googleapis.com^
+
 
  !! Blocks Apple native broadband tracker
 
