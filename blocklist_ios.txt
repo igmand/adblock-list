@@ -406,7 +406,6 @@
 ||video-stats.l.google.com^
 ||googleads.g.doubleclick.net/pagead/id^$important
 ||static.doubleclick.net^$important
-||sn-cxauxaxjvh-hn9es.googlevideo.com^
 ||sn-4g5ednse.googlevideo.com^
 ||static.doubleclick.net/instream/ad_status.js$script
 ||tagmanager.google.com^
