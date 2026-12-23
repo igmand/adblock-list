@@ -565,11 +565,6 @@
 ||google.com/ads/user-lists^
 ||youtubei/v1/player/ad_break^
 ||youtubei/v1/log_event?alt=json^
-||sn-cxauxaxjvh-hn9es.googlevideo.com^
-||sn-4g5ednse.googlevideo.com^
-
-
-
 
 ! Block telemetry
 ||beacon.*^
