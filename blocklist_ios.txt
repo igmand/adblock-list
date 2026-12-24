@@ -92,7 +92,6 @@
 ||_aaplcache._tcp.Google.pl^
 ||cdn.ampproject.og^
 ||taboola.com^
-||kinopoisk-ru.clstorage.net^
 ||graph.instagram.com^
 ||star.c10r.facebook.com^
 ||graph-fallback.facebook.com^
@@ -141,6 +140,7 @@
 ||api-analytics.edostavka.by^
 ||uniproxy.alice.yandex.net^
 ||app.tanker.yandex.net^
+@@||cdnrmmhfbmozlswruhrk.svc.cdn.yandex.net^
 ||api.browser.yandex.ru^
 ||favicon.yandex.net^
 ||skan.singular.net^
