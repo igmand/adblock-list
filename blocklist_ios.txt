@@ -92,6 +92,7 @@
 ||_aaplcache._tcp.Google.pl^
 ||cdn.ampproject.og^
 ||taboola.com^
+||kinopoisk-ru.clstorage.net^
 ||graph.instagram.com^
 ||star.c10r.facebook.com^
 ||graph-fallback.facebook.com^
