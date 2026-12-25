@@ -687,6 +687,8 @@
 ||mailgun.org^
 ||brevo.com^
 ||sp1-brevo.net^
+||grok.com^
+||grok.x.com^
 ||ynuf.aliapp.org^
 ||mintegral.net^
 ||rayjump.com^
