@@ -2,7 +2,7 @@
 ! Title:  Blocklist iOS
 ! Homepage:https://github.com/igmand/adblock-list
 ! Description: Filter of malicious web resources (phishing, ads, malware, trackers) targeting ios
-!! Last updated: 2026-12-24
+!! Last updated: 2026-12-25
 
 ||ads.mopub.com^$important
 ||crashlytics.com^$important
@@ -671,6 +671,41 @@
 ||rpc.alice.yandex.ru^
 @@||static.rambler.ru^
 
+! AI adblock
+||meta.ai^
+||www.meta.ai^
+||grok.com^
+||grok.x.com^
+||grok-v2.x.aii^
+||a-api.anthropic.comi^
+||a-cdn.anthropic.comi^
+||anthropic.comi^
+||claude.aii^
+||claude.comi^
+||api3.siftscience.comi^
+||api.openai.comi^
+||cdn.oaistatic.comi^
+||chat.openai.comi^
+||app.launchdarkly.comi^
+||cdn.workos.comi^
+||ct.sendgrid.net
+||featureassets.org
+||featuregates.org
+||forwarder.workos.com
+||intercom.io
+||js.stripe.com
+||rum.browser-intake-datadoghq.com
+||statsig.com
+||statsigapi.net
+||oaiusercontent.comi^
+||openai.comi^
+||admin.mistral.aii^
+||console.mistral.aii^
+||chat.mistral.aii^
+||u.expo.devi^
+||a1914.dscapi9.akamai.neti^
+
+
 
 
 ! Block dangerous scripts and executable files
@@ -687,8 +722,6 @@
 ||mailgun.org^
 ||brevo.com^
 ||sp1-brevo.net^
-||grok.com^
-||grok.x.com^
 ||ynuf.aliapp.org^
 ||mintegral.net^
 ||rayjump.com^
