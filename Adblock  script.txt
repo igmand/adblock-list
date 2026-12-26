@@ -1,8 +1,279 @@
 ![Adblock iOS ]
 ! Title:  Block script
-! Homepage:https://github.com/igmand/adblock-list
 ! Description: Filter of web resources (phishing, ads, malware, trackers) 
-!! Last updated: 2026-11-22
+!! Last updated: 2026-12-26
+
+! --- Блокировка доступа к локальной сети из интернета (защита от DNS Rebinding атак) ---
+||192.168.*^$third-party
+||10.*^$third-party
+||172.16.*^$third-party
+
+! --- Блокировка прямой загрузки потенциально опасных исполняемых файлов с неизвестных сайтов ---
+||*$ext=scr,third-party
+||*$ext=bat,third-party
+||*$ext=cmd,third-party
+||*$ext=vbs,third-party
+||*$ext=ps1,third-party
+
+! --- Блокировка часто используемых для фишинга и спама доменных зон (опционально) ---
+||*.mov^
+||*.tk^
+||*.ml^
+||*.ga^
+||*.cf^
+||*.gq^
+||*.top^
+
+! --- Блокировка известных паттернов криптомайнеров ---
+||coinhive.com^$important
+||coin-hive.com^$important
+||coinimp.com^$important
+||webmine.cz^$important
+||minexmr.com^$important
+||nanopool.org^$important
+||crypto-loot.com^$important
+||jsecoin.com^$important
+||cryptonight.net^$important
+||*coinhive*^
+||*cryptoloot*^
+||*minero*^
+
+
+!Custom filtering rules
+
+||vortex.data.microsoft.com^$important
+||settings-win.data.microsoft.com^$important
+||watson.telemetry.microsoft.com^$important
+||telemetry.microsoft.com^$important
+||umwatsonc.events.data.microsoft.com^$important
+||dc.services.visualstudio.com^$important
+||mobile.events.data.microsoft.com^$important
+||app-measurement.com^$important
+||firebase-settings.crashlytics.com^$important
+||api.segment.io^$important
+||sinkhole.cert.pl^$important
+||gafdcyber.com^$important
+||payload-security.net^$important
+||teamviewer-mirror.cn^$important
+||windows-updates-server.tk^$important
+
+! --------------------------------------------------------------------------
+||0089.mywbe3.com^
+||035bc-ff4b-4cab-bca6-2b633b15def0.gorsefield.cc^
+||0807.st^
+||0utpusetup.tos-cn-shanghai.volces.com^
+||0water.tattoo^
+||10xmac.com^
+||11111111111111111111111111111111.solosquad.cfd^
+||1117kkllj.oss-cn-hongkong.aliyuncs.com^
+||114514shit.top^
+||1215a197.dlt961go.top^
+||123.ywxww.net^
+||132.red-81-42-249.staticip.rima-tde.net^
+||14-0-204-188.static.pccw-hkt.com^
+||150.co.il^
+||156.233.235.86.nip.io^
+||1628394.xyz^
+||167-148-195-171.sslip.io^
+||1717.1000uc.com^
+||178.248.3.202.ll.sta.mana.pf^
+||179.248.3.202.ll.sta.mana.pf^
+||1810000000.xyz^
+||18tllktok.xyz^
+||195.178.110.200.sslip.io^
+||198-macros.com^
+||1d1fb0bb21b94fc0b017a4dada231e17.signseal.store^
+||1minecraft.net^
+||1pcsa.nu^
+||1rvrental.com^
+||1trues.com^
+||1wvfp73huh.ufs.sh^
+||2.26.150.99.sslip.io^
+||2.57.122.176.nip.io^
+||221.37.167.72.host.secureserver.net^
+||222.164.194.35.bc.googleusercontent.com^
+||22lp1.784bcct.life^
+||22qq-client.com^
+||22qqclient.com^
+||264108.xyz^
+||26usdm.oss-cn-beijing.aliyuncs.com^
+||28ac1a-47fe-97aa9fa-081953438-583a20e8.brackendell.cc^
+||297-47d1-852d-0f1a190c45.garbagestress.cc^
+||2duo.com.br^
+||2glossy.com^
+||2goelectricity.cloud^
+||2homebrews.com^
+||2qqqqq.oss-cn-hongkong.aliyuncs.com^
+||33841-28554.dchost.com^
+||3byy0j.oss-cn-beijing.aliyuncs.com^
+||3d4ebf0-54a1-4844-bd7a-709370159964.selectivewilled.cc^
+||3t4y5jhtgr333.shop^
+||434f06c-geik4j16cf-d1fa-73d9f.acutelyunfailing.cc^
+||45.156.87.102.sslip.io^
+||45.61.178.110.sslip.io^
+||4eclient.com^
+||4flng-filedrive.sbs^
+||4k4iard.tupek.store^
+||4seasonsfloor.screenconnect.com^
+||5459-457c-fdff.tawnyfold.cc^
+||65512.cfd^
+||67clientofficial.shop^
+||69-165-75-105.sslip.io^
+||6ab746fb57212ca6e1e7b121.imgix.net^
+||6ae7d77987027fb6113ab10c.imgix.net^
+||6af3227a926b60443dfa4412.imgix.net^
+||6qz2a.com^
+||6sim.vip^
+||6tu2zzl7q5wtdm6icmutlb6ifr7zz3z2svxvieaz7u4pqxrbblc7ltid.onion^
+||70.179.169.192.host.secureserver.net^
+||77-239-124-172.sslip.io^
+||77-239-124-175.sslip.io^
+||m.0-f.uk^
+||m.00000msc.com^
+||m.0000504.com^
+||m.0000678.com^
+||m.0006222.com^
+||i2qnb37.0009tv4ankr8.top^
+||onwineeu.001.bg^
+||allegro.00123192s.casa^
+||baarai.001577.xyz^
+||m.00179.cc^
+||m.001mika.com^
+||m.001xcp.com^
+||m.00228gg.com^
+||m.00228mm.com^
+||allegro.002309gii.surf^
+||allegro.00239g8g8g8.pl^
+||allegro.002potewi4.surf^
+||allegro.003120312goo.click^
+||m.00395.net^
+||m.003xcp.com^
+||hook.cap.0041600.xyz^
+||allegrolokalnie.004852.vu^
+||allegrolokalnie.005217.click^
+||m.00711.vip^
+||m.0077wd.com^
+||xz.00824.co^
+||allegrolokalnie.008475.vu^
+||m.0086bet.com^
+||m.0088kf.com^
+||404.008php.com^
+||sl.008php.com^
+||vn404.008php.com^
+||x404.008php.com^
+||alebilet.009918.click^
+||allegro.009918.click^
+||allegrolokalnie.009918.click^
+||olx.009918.click^
+||vinted.009918.click^
+||unterstutzung.00web.net^
+||bbb.0101011010010111001.com^
+||google-tts.010208.xyz^
+||allegro.01023012po5.click^
+||m.010299.com^
+||xz.01075.co^
+||tools.010dns.nl^
+||m.010yh.com^
+||m.01122233.com^
+||xz.01152.co^
+||xz.01195.co^
+||allegro.012001poei.surf^
+
+! --------------------------------------------------------------------------
+!  ФИШИНГ: поддельные страницы входа и банков
+! --------------------------------------------------------------------------
+||kelmari-zovkelo-ravzani.pages.dev^
+||instagramfeed.pages.dev^
+||7716dsboards-91123sttingsdvice.74-163-88-173.cpanel.site^
+||574839129.amplify.app^
+||netflix.ativapp.us^
+||www.activar-124-198-132-135.sslip.io^
+||www.facebookloginapp.blogspot.com^
+||melrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev^
+||www.roblox.com.ss^
+||hedoesnotcareaboutyou.com^
+||billing.verify-netflix.com^
+||esl-org-msg-claim-verify.cfd^
+||webapps-suitestrezer.systeme.io^
+||www.roblox.com.pt^
+||rfp-docs.amplify.app^
+||chat-whatsapp-verif.vercel.app^
+||lty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev^
+||51c015ee.adobesecureportal.pages.dev^
+||velzari-mavzuko-dorkani.pages.dev^
+||sp28ct-havem-biz-zurim-qitek.pages.dev^
+||sp30ct-qavel-biz-norik-zumed.pages.dev^
+||www.roblox.ss^
+||roblox.com.ss^
+||www.connect.ce.seventure.fr^
+||connect.ce.seventure.fr^
+||africanarealestate.com^
+||coinbases-support.vercel.app^
+||www.roblox.ly^
+||parcelforce.204-168-249-21.cpanel.site^
+||www.netflixclone-eight-snowy.vercel.app^
+||instagram-login-account.vercel.app^
+||ravmelo-zulzari-kavdumo.pages.dev^
+||netflixclone-eight-snowy.vercel.app^
+||d625mr0dvb.wpdns.site^
+||support-portal.vu^
+||www.nhhkl.blogspot.com^
+||roblox.com.et^
+||wildpigger.github.io^
+
+! --------------------------------------------------------------------------
+!   SDK: сбор данных об устройстве и геолокации
+! --------------------------------------------------------------------------
+||appsflyer.com^
+||adjust.com^
+||kochava.com^
+||branch.io^
+||amplitude.com^
+||mixpanel.com^
+||segment.io^
+||flurry.com^
+||localytics.com^
+||chartboost.com^
+||tapjoy.com^
+||ironsrc.com^
+||applovin.com^
+||inmobi.com^
+||startapp.com^
+||vungle.com^
+||mopub.com^
+||app-measurement.com^
+||crashlytics.com^
+||firebaselogging-pa.googleapis.com^
+||a-graph.facebook.com^
+
+! Canary-домен Firefox: ответ NXDOMAIN отключает встроенный DoH (TRR)
+||use-application-dns.net^$dnsrewrite=NXDOMAIN;;
+
+! Блок HTTPS/SVCB-записей: ECH не прячет SNI, iOS не апгрейдит DNS до DoH (DDR)
+! Опционально: может замедлить HTTP/3
+$dnstype=HTTPS
+
+! Полная блокировка домена и всех поддоменов, приоритет над исключениями
+||malware-example.tld^$important
+
+! Жёсткий ответ «домен не существует» вместо 0.0.0.0
+||malware-example.tld^$dnsrewrite=NXDOMAIN;;
+
+! DNS-туннелирование: запрет экзотических типов запросов к подозрительному домену
+||tunnel-example.tld^$dnstype=TXT|NULL|ANY
+
+! ===== Область действия и исключения =====
+! Только для конкретного клиента (AdGuard Home / AdGuard DNS)
+||risky-example.tld^$client='iPhone'
+
+! По типу устройства/ОС (только AdGuard Home)
+||risky-example.tld^$ctag=device_phone|os_ios
+
+! Allowlist при ложном срабатывании
+@@||legit-example.tld^
+
+! Отключить ошибочное правило из подключённого списка
+||legit-example.tld^$badfilter
 
 ||a.wb.ru/sdk/sdk.js$script
 ||image.sendsay.ru/app/js/forms/forms.min.js$script
@@ -63,6 +334,23 @@
 ||ammyy.com^
 ||aeroadmin.com^
 ||remotedesktop.google.com^
+||teads.tv^
+||33across.com^
+||bidswitch.net^
+||adroll.com^
+||zedo.com^
+||indexww.com^
+||contextweb.com^
+||outbrain.com^
+||scorecardresearch.com^
+||quantserve.com^
+||moatads.com^
+||adsafeprotected.com^
+||pubmatic.com^
+||rubiconproject.com^
+||openx.net^
+||casalemedia.com^
+||smartadserver.com^
 
 ! Block telemetry
 ||beacon.*^
