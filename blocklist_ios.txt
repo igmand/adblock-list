@@ -668,6 +668,8 @@
 ||uniproxy.alice.yandex.ru^
 ||uniproxy.alice.yandex.net^
 ||rpc.alice.yandex.ru^
+||ya.cc^
+||cpa.s3.yandex.net^
 @@||static.rambler.ru^
 
 ! AI adblock
