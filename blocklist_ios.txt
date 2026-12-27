@@ -126,6 +126,7 @@
 ||acs.m.taobao.com^
 ||apmplus.volces.com^
 ||tracker-api.vk-analytics.ru^
+||gate3.wallet.brave.com^
 ||mobile.events.data.microsoft.com^
 ||oneclient.sfx.ms^
 ||gs-loc-apple.com^
@@ -609,6 +610,7 @@
 ||avatars.mds.yandex.net/get-adfox-content/^
 ||yandex.ru/adfox/^
 ||yandex.by/adfox/^
+||yandex.by/an/count/^
 ||yandex.ru/ads/trace?pcodever=1305060^
 ||yandex.com/clck/click/^
 ||yandex.ru/clck/click/^
