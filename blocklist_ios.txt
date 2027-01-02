@@ -2,7 +2,7 @@
 ! Title:  Blocklist iOS
 ! Homepage:https://github.com/igmand/adblock-list
 ! Description: Filter of malicious web resources (phishing, ads, malware, trackers) targeting ios
-!! Last updated: 2026-12-26
+!! Last updated: 2027-01-02
 
 ||ads.mopub.com^$important
 ||crashlytics.com^$important
@@ -650,6 +650,7 @@
 ||eh.vk.com^
 ||ipv4-internet.yandex.net^
 ||ipv6-internet.yandex.net^
+||mc.webvisor.org^
 ||trace-flow.ru^
 ||sdk.mail.ru^
 ||yandex-sync.rutarget.ru^
@@ -727,7 +728,9 @@
 ! === Narrow exception: corporate macro templates ===
 @@||sharepoint.corp.example.com^*/Reports/*.xlsm$important
 
-
+||connect.facebook.net^
+||facebook.com/tr^
+||facebook.net^
 ||mailgun.org^
 ||brevo.com^
 ||sp1-brevo.net^
