@@ -672,6 +672,7 @@
 ||rpc.alice.yandex.ru^
 ||ya.cc^
 ||cpa.s3.yandex.net^
+||yastatic.net/naydex/translate-yandex-ru/^
 ||yastatic.net/safeframe-bundles/0.89/1-1-0/render.html^
 @@||static.rambler.ru^
 
