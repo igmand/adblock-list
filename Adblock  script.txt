@@ -7,6 +7,8 @@
 ||192.168.*^$third-party
 ||10.*^$third-party
 ||172.16.*^$third-party
+||127.0.0.1^$third-party,important
+||localhost^$third-party,important
 
 ! --- Блокировка прямой загрузки потенциально опасных исполняемых файлов с неизвестных сайтов ---
 ||*$ext=scr,third-party
