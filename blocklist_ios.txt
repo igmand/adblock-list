@@ -65,7 +65,6 @@
 ||analytics.google.com^$important
 ||conversions.appsflyer.com^
 ||ya-keyboard.s3.yandex.net^
-||metrics.icloud.com^
 ||telemetry.tradingview.com^
 ||rum.u-team.by^
 ||mindbox.ru^
@@ -100,8 +99,6 @@
 ||pg.cdn.viber.com^
 ||smb-api.viber.com^
 ||clients-content.viber.co^
-||yandex.by/an/count/^$important
-||yandex.by/an/count/$app=~com.yandex.browser
 ||metrika.js^
 ||jivosite.com^
 ||cdn.diginetica.net^
@@ -124,7 +121,6 @@
 ||gate3.wallet.brave.com^
 ||mobile.events.data.microsoft.com^
 ||oneclient.sfx.ms^
-||gs-loc-apple.com^
 ||meta-ai-realtime.facebook.com^
 ||wearable-ai-realtime.facebook.com^
 ||report.appmetrica.yandex.net^
@@ -138,9 +134,6 @@
 @@||cdnrmmhfbmozlswruhrk.svc.cdn.yandex.net^
 ||skan.singular.net^
 ||app.revenuecat.com^
-||guzzoni-apple-com^
-||guzzoni.apple.com^
-||yandex-pogoda.static-storage.net^
 ||advideo.dsp.yandexadexchange.net^
 ||rtb-eu-warsaw.intent.ai^
 ||px.arcspire.io^
@@ -198,8 +191,6 @@
 ||sync.dmp.otm-r.com^
 ||tt.ttarget.ru^
 ||x01.aidata.io^
-||yandex-dmp-sync.rutarget.ru^
-||yandex-sync.rutarget.ru^
 ||an.mail.ru^
 ||531311.ms.dzen.ru^
 ||541311.ms.dzen.ru^
@@ -429,6 +420,8 @@
 ||yandexmetrica.com^
 ||yandex-pogoda.static-storage.net^
 ||yandex-sync.rutarget.ru^
+||yandex-dmp-sync.rutarget.ru^
+||yandex.by/an/count/$app=~com.yandex.browser
 ||yastatic.net/naydex/translate-yandex-ru/^
 ||yastatic.net/safeframe-bundles/0.89/1-1-0/render.html^
 ||ymetrica.com^
@@ -586,6 +579,8 @@
 ||gsp57-ssl-background.ls.apple.com^
 ||graffiti-tags.apple.com^
 ||gs-loc.apple.com^
+||guzzoni-apple-com^
+||guzzoni.apple.com^
 ||iad-apple.com.akadns.net^
 ||iad.apple.com^
 ||iadcontent-lb.apple.com.akadns.net^
